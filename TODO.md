@@ -2,6 +2,7 @@
   - [X] __init__.py
   - [X] acquisition_functions.py
   - [X] gp_acquisition.py
+  - [X] proposal.py
   - [ ] convergence.py
   - [ ] gpr.py
   - [ ] kernels.py
@@ -9,7 +10,6 @@
   - [ ] mpi.py
   - [ ] plots.py
   - [ ] preprocessing.py
-  - [ ] proposal.py
   - [ ] run.py --> check prints --> move progress to own file
   - [ ] svm.py
   - [ ] tools.py

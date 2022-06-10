@@ -1,8 +1,8 @@
 - [JESUS] clean up, fix defaults, flag unused things with `# UNUSED` (decide whether delete/keep-for-us/release)
-  - [ ] __init__.py
-  - [ ] acquisition_functions.py
+  - [X] __init__.py
+  - [X] acquisition_functions.py
+  - [X] gp_acquisition.py
   - [ ] convergence.py
-  - [ ] gp_acquisition.py
   - [ ] gpr.py
   - [ ] kernels.py
   - [ ] mc.py --> take over the ones in run.py

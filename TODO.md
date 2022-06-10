@@ -1,0 +1,27 @@
+- [JESUS] clean up, fix defaults, flag unused things with `# UNUSED` (decide whether delete/keep-for-us/release)
+  - [ ] __init__.py
+  - [ ] acquisition_functions.py
+  - [ ] convergence.py
+  - [ ] gp_acquisition.py
+  - [ ] gpr.py
+  - [ ] kernels.py
+  - [ ] mc.py --> take over the ones in run.py
+  - [ ] mpi.py
+  - [ ] plots.py
+  - [ ] preprocessing.py
+  - [ ] proposal.py
+  - [ ] run.py --> check prints --> move progress to own file
+  - [ ] svm.py
+  - [ ] tools.py
+- [JONAS] clean up test script
+  - [ ] "tests/" folder
+  - [ ] put likelihood generators in a separate file
+  - [ ] create a "single-test" script --> pytest
+  - [ ] script for running single-test many times and check dists of true KL's, #points, zeta...
+  - [ ] prepare "standard runs" to be run before release and after every change
+  - [ ] [optional] Use for further optimisation
+- PLOTS! for the talk (using the script above)
+- [NILS] planck LITE examples!
+- re-visit examples in the paper and the "examples" folder
+- documentation
+- paper

@@ -9,7 +9,7 @@
   - [ ] mc.py --> take over the ones in run.py
   - [X] mpi.py
   - [ ] plots.py
-  - [ ] preprocessing.py
+  - [X] preprocessing.py
   - [ ] run.py --> check prints --> move progress to own file
   - [ ] svm.py
   - [ ] tools.py

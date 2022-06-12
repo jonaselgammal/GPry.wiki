@@ -3,7 +3,7 @@
   - [X] acquisition_functions.py
   - [X] gp_acquisition.py
   - [X] proposal.py
-  - [ ] convergence.py
+  - [X] convergence.py
   - [ ] gpr.py
   - [ ] kernels.py
   - [ ] mc.py --> take over the ones in run.py

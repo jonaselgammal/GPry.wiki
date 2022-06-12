@@ -6,13 +6,13 @@
   - [X] convergence.py
   - [X] gpr.py (see TODO about hard-coded hyperparam bounds in a print)
   - [X] kernels.py (maybe remove some of them?)
-  - [ ] mc.py --> take over the ones in run.py
+  - [X] mc.py --> take over the ones in run.py
   - [X] mpi.py
   - [ ] plots.py
   - [X] preprocessing.py
   - [ ] run.py --> check prints --> move progress to own file
   - [X] svm.py
-  - [ ] tools.py
+  - [X] tools.py
 - [JONAS] clean up test script
   - [ ] "tests/" folder
   - [ ] put likelihood generators in a separate file

@@ -4,10 +4,10 @@
   - [X] gp_acquisition.py
   - [X] proposal.py
   - [X] convergence.py
-  - [ ] gpr.py
-  - [ ] kernels.py
+  - [X] gpr.py (see TODO about hard-coded hyperparam bounds in a print)
+  - [X] kernels.py (maybe remove some of them?)
   - [ ] mc.py --> take over the ones in run.py
-  - [ ] mpi.py
+  - [X] mpi.py
   - [ ] plots.py
   - [ ] preprocessing.py
   - [ ] run.py --> check prints --> move progress to own file

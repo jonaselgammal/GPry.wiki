@@ -11,7 +11,7 @@
   - [ ] plots.py
   - [X] preprocessing.py
   - [ ] run.py --> check prints --> move progress to own file
-  - [ ] svm.py
+  - [X] svm.py
   - [ ] tools.py
 - [JONAS] clean up test script
   - [ ] "tests/" folder

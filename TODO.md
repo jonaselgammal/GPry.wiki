@@ -8,11 +8,13 @@
   - [X] kernels.py (maybe remove some of them?)
   - [X] mc.py --> take over the ones in run.py
   - [X] mpi.py
-  - [ ] plots.py
+  - [X] plots.py
   - [X] preprocessing.py
-  - [ ] run.py --> check prints --> move progress to own file
   - [X] svm.py
   - [X] tools.py
+  - [ ] run.py --> check prints
+  - [X] [NEW] progress.py (for Progress class)
+  - [X] [NEW] io.py (for checkpointing-related functions)
 - [JONAS] clean up test script
   - [ ] "tests/" folder
   - [ ] put likelihood generators in a separate file

@@ -12,7 +12,7 @@
   - [X] preprocessing.py
   - [X] svm.py
   - [X] tools.py
-  - [ ] run.py --> check prints
+  - [X] run.py --> check prints
   - [X] [NEW] progress.py (for Progress class)
   - [X] [NEW] io.py (for checkpointing-related functions)
 - [JONAS] clean up test script
